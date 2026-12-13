@@ -1,0 +1,7 @@
+Afghanistan saffron exports (HS 091020), 2015-2019 - Tableau Public workbook
+
+Dashboard A (overview): https://public.tableau.com/app/profile/muhammad.yasir6432/viz/Afghanistansaffronexports2015-2019/A_Overview
+Dashboard B (mirror check): https://public.tableau.com/app/profile/muhammad.yasir6432/viz/Afghanistansaffronexports2015-2019/B_Mirror
+
+Note: Both dashboards are tabs of one workbook. Worksheets are hidden.
+Data: UN Comtrade, reporter Afghanistan, HS 091020, 2015-2019 only.
