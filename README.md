@@ -9,8 +9,8 @@ Analysis of Afghanistan's exports of saffron (HS 091020) using UN Comtrade data,
 - Dashboard A, exports overview: https://public.tableau.com/app/profile/muhammad.yasir6432/viz/Afghanistansaffronexports2015-2019/A_Overview/
 - Dashboard B, mirror check (second tab of the same workbook): https://public.tableau.com/app/profile/muhammad.yasir6432/viz/Afghanistansaffronexports2015-2019/B_Mirror/
 
-![Dashboard A](visuals/dashboard_A_tableau.png.png)
-![Dashboard B](visuals/dashboard_B_tableau.png.png)
+![Dashboard A](visuals/dashboard_A_tableau.png)
+![Dashboard B](visuals/dashboard_B_tableau.png)
 
 ## Key findings
 - Export value grew from 3.3 to 26.4 million US$ (CAGR 68.1%), and quantity from 2.2 to 33.6 tonnes. Most of the growth came in 2017-2018.
